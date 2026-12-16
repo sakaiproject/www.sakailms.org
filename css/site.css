@@ -218,6 +218,15 @@ body.refresh .hero-actions {
 }
 body.refresh .hero-actions .button,
 body.refresh .community-band .button { margin: 0; }
+body.refresh.donate-page .hero-actions {
+  flex-direction: column;
+  align-items: flex-start;
+}
+body.refresh.donate-page .donate-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 body.refresh .connect-band button {
   margin: 4px 0 0;
   display: inline-block;
